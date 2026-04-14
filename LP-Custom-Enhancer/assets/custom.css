@@ -1,0 +1,83 @@
+/* Ép màu chữ cho mọi nút Enroll Now và Finish Course, kể cả khi theme dùng !important */
+html body .learn-press-courses .button,
+html body .learn-press-courses button,
+html body .learn-press-courses .course-enroll,
+html body .learn-press-courses .lp-enroll-btn,
+html body .course-enroll,
+html body .lp-enroll-btn,
+html body .button-enroll-now,
+html body .button-finish-course,
+html body .lp-button,
+html body .lp-button-enroll,
+html body .lp-button-finish,
+html body .button,
+html body button,
+html body .ast-button {
+    color: #fff !important;
+}
+/* Đảm bảo đổi màu mọi nút Enroll Now và Finish Course ở cả trang chi tiết và danh sách */
+html body .learn-press .lp-course-buttons .button-enroll-course,
+html body .learn-press .lp-course-buttons .lp-button,
+html body .learn-press .button-enroll-course,
+html body .learn-press .lp-button,
+html body .lp-button.button-enroll-course,
+html body .lp-button-enroll,
+html body .lp-course-buttons .button-enroll-course,
+html body .lp-course-buttons .lp-button,
+html body .learn-press .button-finish-course,
+html body .learn-press .lp-button-finish,
+html body .lp-button.button-finish-course,
+html body .lp-button-finish,
+html body .lp-course-buttons .button-finish-course,
+html body .button-enroll-now,
+html body .button-finish-course,
+html body .course-enroll,
+html body .lp-enroll-btn,
+html body .learn-press-courses .button,
+html body .learn-press-courses button,
+html body .learn-press-courses .course-enroll,
+html body .learn-press-courses .lp-enroll-btn,
+html body .button,
+html body button,
+html body .ast-button {
+    background-color: #27ae60 !important;
+    color: #fff !important;
+    border: 1px solid #27ae60 !important;
+    border-radius: 5px !important;
+    background-image: none !important;
+    box-shadow: 0 4px 6px rgba(39, 174, 96, 0.3) !important;
+    font-weight: bold !important;
+    padding: 10px 25px !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+}
+/* Ghi đè mạnh nhất cho nút Enroll Now và Finish Course sang màu xanh lá, bao gồm mọi class phổ biến của LearnPress và Astra */
+html body .learn-press .lp-course-buttons .button-enroll-course,
+html body .learn-press .lp-course-buttons .lp-button,
+html body .learn-press .button-enroll-course,
+html body .learn-press .lp-button,
+html body .lp-button.button-enroll-course,
+html body .lp-button-enroll,
+html body .lp-course-buttons .button-enroll-course,
+html body .lp-course-buttons .lp-button,
+html body .learn-press .button-finish-course,
+html body .learn-press .lp-button-finish,
+html body .lp-button.button-finish-course,
+html body .lp-button-finish,
+html body .lp-course-buttons .button-finish-course,
+html body .button-enroll-now,
+html body .button-finish-course,
+html body .button,
+html body button,
+html body .ast-button {
+    background-color: #27ae60 !important;
+    color: #fff !important;
+    border: 1px solid #27ae60 !important;
+    border-radius: 5px !important;
+    background-image: none !important;
+    box-shadow: 0 4px 6px rgba(39, 174, 96, 0.3) !important;
+    font-weight: bold !important;
+    padding: 10px 25px !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+}
